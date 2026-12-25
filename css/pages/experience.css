@@ -1,0 +1,179 @@
+/* Experience Page Styles */
+
+.experience-hero {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gradient-hero);
+    text-align: center;
+    padding: var(--space-5xl) var(--container-padding);
+}
+
+.experience-hero__content {
+    max-width: 800px;
+}
+
+.experience-hero__label {
+    font-size: var(--text-xs);
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+    margin-bottom: var(--space-lg);
+}
+
+.experience-hero__title {
+    font-size: var(--text-4xl);
+    color: var(--text-inverse);
+    margin-bottom: var(--space-xl);
+}
+
+.experience-hero__subtitle {
+    font-size: var(--text-xl);
+    color: var(--text-inverse);
+    opacity: 0.7;
+    font-style: italic;
+}
+
+/* Philosophy Section */
+.philosophy {
+    padding: var(--space-5xl) 0;
+    background: var(--ivory);
+}
+
+.philosophy__content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.philosophy__title {
+    font-size: var(--text-3xl);
+    color: var(--purple-deep);
+    margin-bottom: var(--space-2xl);
+}
+
+.philosophy__text {
+    font-size: var(--text-lg);
+    color: var(--text-body);
+    line-height: 2;
+    margin-bottom: var(--space-xl);
+}
+
+/* Values Grid */
+.exp-values {
+    padding: var(--space-5xl) 0;
+    background: var(--blush-pink);
+}
+
+.exp-values__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-2xl);
+}
+
+.exp-values__item {
+    text-align: center;
+    padding: var(--space-3xl) var(--space-xl);
+    background: var(--ivory);
+    border-radius: var(--radius-lg);
+}
+
+.exp-values__icon {
+    font-size: var(--text-4xl);
+    margin-bottom: var(--space-xl);
+}
+
+.exp-values__title {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    color: var(--purple-deep);
+    margin-bottom: var(--space-md);
+}
+
+.exp-values__text {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+/* Quote Section */
+.quote-section {
+    padding: var(--space-5xl) 0;
+    background: var(--purple-light);
+    text-align: center;
+}
+
+.quote-section__content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.quote-section__text {
+    font-family: var(--font-display);
+    font-size: var(--text-3xl);
+    font-style: italic;
+    color: var(--purple-deep);
+    line-height: 1.5;
+    margin-bottom: var(--space-xl);
+}
+
+.quote-section__author {
+    font-size: var(--text-sm);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+}
+
+/* Promise Section */
+.promise {
+    padding: var(--space-5xl) 0;
+    background: var(--ivory);
+}
+
+.promise__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-xl);
+}
+
+.promise__item {
+    text-align: center;
+    padding: var(--space-xl);
+}
+
+.promise__number {
+    font-family: var(--font-display);
+    font-size: var(--text-4xl);
+    color: var(--purple-soft);
+    margin-bottom: var(--space-md);
+}
+
+.promise__title {
+    font-size: var(--text-sm);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--purple-deep);
+}
+
+@media (max-width: 1024px) {
+    .exp-values__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .promise__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .exp-values__grid,
+    .promise__grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
